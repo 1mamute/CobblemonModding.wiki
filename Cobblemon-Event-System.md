@@ -41,7 +41,6 @@ In event-driven programming, **events** are signals emitted by objects to indica
       - [Example in Kotlin](#example-in-kotlin-7)
       - [Example in Java](#example-in-java-7)
   - [Best Practices](#best-practices)
-    - [When to Use Which](#when-to-use-which)
 
 ---
 
@@ -474,8 +473,6 @@ CobblemonEvents.SHOULDER_MOUNT.postThen(shoulderMountEvent,
 ---
 
 ## Best Practices
-
-### When to Use Which
 
 1. **Use Appropriate Observable Types:**
    - **`SimpleObservable`**: for basic event notifications without extra control.
