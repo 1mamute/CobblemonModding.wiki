@@ -78,7 +78,7 @@ CobblemonEvents.POKEMON_CAPTURED
 Instead of this:
 
 ```java
-CobblemonEvents.getPOKEMON_FAINTED()
+CobblemonEvents.getPOKEMON_CAPTURED()
 ```
 
 ---
