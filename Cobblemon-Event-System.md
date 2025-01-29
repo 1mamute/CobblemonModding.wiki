@@ -218,6 +218,8 @@ First we need to create a class that inherits from the [Cancelable interface](ht
 data class CancelableStringEvent(var message: String, var isCanceled: Boolean = false) : Cancelable
 ```
 
+Then we can use it in the CancelableObservable:
+
 ```kotlin
 val cancelableObservable = CancelableObservable<CancelableStringEvent>()
 
